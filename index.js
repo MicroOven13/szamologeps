@@ -3,9 +3,9 @@ let masodikSzamjegySzovege = "";
 let muvelet = "";
 
 const szamok = document.getElementsByClassName("szam");
-const fosok = document.getElementById("fos");
+const fosok = document.getElementsByClassName("fos");
 const kiiro = document.getElementById("kiirato");
-const egyenloseg = document.getElementById("egyenlo");
+const egyenlo = document.getElementById("egyenlo");
 console.log(szamok[0].textContent);
 
 for (let index = 0; index < szamok.length; index++) {
@@ -13,9 +13,9 @@ for (let index = 0; index < szamok.length; index++) {
 }
 
 function beir(event) {
-  console.log(event.target);
-  console.log(event.target.textContent);
-  kiiro.value += event.target.textContent;
+  console.log(event.target)
+  console.log(event.target.textContent)
+  kiiro.value += event.target.textContent
 }
 
 for (let index = 0; index < fosok.length; index++) {
@@ -43,7 +43,7 @@ function szamolas() {
     eredmeny = Number(elsoSzamjegySzovege) * Number(masodikSzamjegySzovege);
   if (muvelet == "/")
     eredmeny = Number(elsoSzamjegySzovege) / Number(masodikSzamjegySzovege);
-  if (muvelet == "=")
+  if (muvelet == "C")
     eredmeny = Number(elsoSzamjegySzovege) + Number(masodikSzamjegySzovege);
 
   kiiro.value = eredmeny;
@@ -51,7 +51,7 @@ function szamolas() {
   const torles = document.getElementById("torles");
 
   torles.addEventListener("click", kitorles);
-  function kitorolni() {
+  function kitorles() {
     kiiro.value = "";
     elsoSzamjegySzovege = "";
     masodikSzamjegySzovege = "";
